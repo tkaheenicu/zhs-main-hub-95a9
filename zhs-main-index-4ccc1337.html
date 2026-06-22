@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>华体会 · 页面说明与稳定入口</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #faf7f2;
+            font-family: 'Georgia', 'Times New Roman', '宋体', 'SimSun', serif;
+            color: #3e3a36;
+            line-height: 1.8;
+            padding: 2rem 1rem;
+        }
+
+        .article-wrap {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fffcf7;
+            border-radius: 2px;
+            padding: 2.5rem 2rem 3rem;
+            box-shadow: 0 1px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            color: #2f2b27;
+            margin-bottom: 0.25rem;
+            border-left: 4px solid #bfa68f;
+            padding-left: 1.2rem;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            color: #8b8078;
+            margin: 0.5rem 0 2rem 1.6rem;
+            font-style: italic;
+            border-bottom: 1px solid #e5ddd5;
+            padding-bottom: 0.75rem;
+        }
+
+        p {
+            margin: 1.4rem 0;
+            text-align: justify;
+            word-spacing: 0.05em;
+        }
+
+        .intro-highlight {
+            font-size: 1.05rem;
+            background: #f3ede8;
+            padding: 0.5rem 1rem;
+            border-radius: 0 6px 6px 0;
+            border-left: 4px solid #b0927a;
+            color: #3b3732;
+        }
+
+        .quote-block {
+            margin: 2rem 0;
+            padding: 1.2rem 1.8rem;
+            background: #f2ede8;
+            border-radius: 12px;
+            position: relative;
+            font-style: normal;
+            border: 1px solid #dfd5cc;
+        }
+
+        .quote-block::before {
+            content: "❝";
+            font-size: 2.4rem;
+            color: #b9a694;
+            position: absolute;
+            top: -4px;
+            left: 12px;
+            line-height: 1;
+        }
+
+        .quote-block p {
+            margin: 0.4rem 0 0.2rem;
+            padding-left: 1.8rem;
+            color: #504a44;
+        }
+
+        .quote-source {
+            text-align: right;
+            font-size: 0.9rem;
+            color: #8c8279;
+            margin-top: 0.8rem;
+            border-top: 1px dashed #d7cdc3;
+            padding-top: 0.6rem;
+            padding-right: 0.4rem;
+        }
+
+        .feature-item {
+            background: #f8f3ed;
+            padding: 1rem 1.4rem;
+            margin: 1.8rem 0;
+            border-radius: 10px;
+            border-left: 6px solid #b59b86;
+        }
+
+        .feature-item strong {
+            color: #4d3f35;
+            font-weight: 600;
+        }
+
+        .inline-link-wrap {
+            background: #f2ece5;
+            display: inline-block;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-style: normal;
+        }
+
+        a {
+            color: #6f5546;
+            text-decoration: none;
+            border-bottom: 1px solid #c8b6a8;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        a:hover {
+            color: #3f2f25;
+            border-bottom-color: #7a5f4d;
+        }
+
+        .notice-box {
+            margin: 2.2rem 0 1.8rem;
+            padding: 1.2rem 1.5rem;
+            background: #efe9e0;
+            border-radius: 16px 4px 16px 4px;
+            border: 1px solid #dccfc3;
+            font-size: 0.98rem;
+        }
+
+        .notice-box strong {
+            font-weight: 600;
+            color: #4b3f36;
+        }
+
+        .faq-mini {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.2rem;
+            margin: 2rem 0 1rem;
+        }
+
+        .faq-item {
+            background: #fffcf7;
+            border: 1px solid #e1d7ce;
+            border-radius: 10px;
+            padding: 1rem 1.2rem;
+        }
+
+        .faq-item h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #3f362e;
+            margin-bottom: 0.4rem;
+            letter-spacing: 0.3px;
+        }
+
+        .faq-item p {
+            margin: 0.2rem 0 0;
+            font-size: 0.96rem;
+            color: #5c544c;
+        }
+
+        .closing-note {
+            margin-top: 2.2rem;
+            padding: 1.2rem 0 0.2rem;
+            border-top: 1px solid #e2d7ce;
+            font-size: 0.95rem;
+            color: #6d645b;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e4dbd2;
+            margin: 1.8rem 0;
+        }
+
+        @media (max-width: 640px) {
+            .article-wrap {
+                padding: 1.8rem 1rem 2.2rem;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+                padding-left: 0.8rem;
+            }
+
+            .subhead {
+                margin-left: 0.8rem;
+                font-size: 0.95rem;
+            }
+
+            .quote-block {
+                padding: 1rem 1.2rem;
+            }
+
+            .quote-block p {
+                padding-left: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrap">
+        <h1>华体会 · 稳定的入口与简洁的说明</h1>
+        <div class="subhead">—— 一页叙述，关于如何找到它、理解它</div>
+
+        <p class="intro-highlight">
+            有些名字，本身就带着一份体认与参与感。<strong>华体会</strong> 这三个字，于许多朋友而言并不陌生——它是一个持续运转的线上空间，聚合了信息、交流与动态。但任何常被提起的地址，也往往伴随着通道的变迁与访问方式的更迭。这篇短文，就是为了梳理那些最基础的线索。
+        </p>
+
+        <p>
+            过去一段时间，不时有朋友提及，原先的收藏链接忽然无法正常载入，或是在浏览器里给出了一段空白。坦率地说，这类现象在当下的网络环境中并不算意外。域名解析、中间节点、本地缓存……任何一个环节的微小变动，都可能让习惯的路径暂时中断。而我们能做的，就是保留一份最直接、经过核验的地址，放在某个安静的位置，以便需要时回头确认。
+        </p>
+
+        <div class="quote-block">
+            <p>一个稳定的入口，未必需要反复点明，但它应该在需要的时候可以被找到。就像一本翻旧的书里夹着的便签，不声张，却可靠。</p>
+            <div class="quote-source">—— 摘自某次站内笔记</div>
+        </div>
+
+        <p>
+            所以，如果你此刻正试着重新定位 <a href="https://zhs-main-hth.com">华体会</a>，那么上面这个链接就是目前最直接、最常维护的坐标。它指向的是一个聚合了多种内容模块的主站界面，包含信息流、互动板块以及一些持续更新的功能区域。值得一提的是，主站本身也在不断调整结构，所以某些子页面的样式或入口位置可能会随着迭代而发生变化，但顶层域名始终是那个锚点。
+        </p>
+
+        <div class="feature-item">
+            <strong>▎ 关于访问习惯的一点提醒</strong><br>
+            如果你使用浏览器书签或收藏夹，建议直接保存主站地址，而不是某个二级页面。因为部分下级路径可能因调整而临时失效，而根域名总是最稳定的起点。另外，偶尔清理一下浏览器缓存和 DNS 缓存（或使用无痕窗口尝试），也能避免因本地快照过旧导致的连接问题。
+        </div>
+
+        <p>
+            在内容层面，<a href="https://zhs-main-hth.com">华体会</a> 所承载的并非单一维度的信息，更像是一个由不同板块拼合而成的社区化空间。有人在这里关注赛事动态，有人习惯浏览讨论区的帖文，也有一部分人只是偶尔过来翻一翻公告栏。它没有过度包装的宣标语，也没有强制推送的弹窗，整体氛围偏向于平实和自主。
+        </p>
+
+        <div class="notice-box">
+            <strong>⚠️ 提示：</strong> 如果你从其他渠道获取了指向华体会的链接，建议先和官方主站核对一下域名是否一致。网络环境中偶尔会出现仿冒或近似域名，注意查看地址栏中是否完全为 <code>zhs-main-hth.com</code> 的格式，以免误入其他页面。
+        </div>
+
+        <p>
+            另外，有一个小细节或许值得提及：主站首页在移动端和桌面端的呈现略有不同——并非响应式缩放的差异，而是某些模块在窄屏下会折叠为更简洁的列表形式。如果你在手机浏览器上看到的内容与预期不符，不妨切换到桌面版视图试试，或者横向旋转屏幕，有时会触发不同的布局逻辑。
+        </p>
+
+        <hr>
+
+        <h2 style="font-weight:400; font-size:1.3rem; margin: 1.2rem 0 0.8rem; color:#3f362e;">常见疑问·简答</h2>
+        <div class="faq-mini">
+            <div class="faq-item">
+                <h3>Q: 为什么有时候打不开，过一会儿又好了？</h3>
+                <p>A: 这通常与中间网络节点的波动有关，也可能是 CDN 缓存刷新期间的短暂延迟。多数情况下等待几分钟后重试即可恢复。</p>
+            </div>
+            <div class="faq-item">
+                <h3>Q: 华体会是否需要注册才能浏览全部内容？</h3>
+                <p>A: 大部分信息页面无需注册即可阅读，部分互动功能或个性化设置可能需要账户登录。具体以站内指引为准。</p>
+            </div>
+            <div class="faq-item">
+                <h3>Q: 有没有其他备用地址或镜像？</h3>
+                <p>A: 目前官方未公开其他固定镜像。建议优先使用主站 <a href="https://zhs-main-hth.com">华体会</a>，如有临时变动，通常会在站内公告栏说明。</p>
+            </div>
+        </div>
+
+        <p style="margin-top:1.6rem;">
+            最后，想说一点个人的感受：在信息流动越来越快的当下，一个能稳定打开的页面，其实比很多花哨的功能更珍贵。<a href="https://zhs-main-hth.com">华体会</a> 不是什么宏大的平台，它更像一条安静的走廊，连接着不同的人和他们各自关心的事情。如果你恰好需要这条走廊的钥匙，希望上面这些文字能帮到你。
+        </p>
+
+        <div class="closing-note">
+            —— 保持简单，保持连接 · 2025
+        </div>
+    </div>
+</body>
+</html>
